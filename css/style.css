@@ -1,0 +1,382 @@
+/* ======================> Global Styles =======================*/
+:root {
+  --accent-color: #f54a00;
+  --main-text-color: oklch(0.21 0.034 264.665);
+  --secondary-text-color: oklch(0.551 0.027 264.364);
+  --section-background-color: #fffbea;
+  --main-font: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+*,
+*::before,
+*::after {
+  margin: 0%;
+  padding: 0%;
+}
+
+body,
+a {
+  font-family: var(--main-font);
+  color: var(--secondary-text-color);
+  font-weight: 400;
+  font-size: 16px;
+  background-color: var(--section-background-color);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--main-text-color);
+  font-weight: 700;
+}
+/*======================== End Global Styles ==================*/
+
+/*============================== navbar========================*/
+nav {
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+nav .container .brand-logo .brand-icon {
+  font-size: 20px;
+  color: white;
+  background-color: var(--accent-color);
+  width: 50px;
+  height: 50px;
+  box-shadow: -1px 5px 12px rgba(0, 0, 0, 0.15);
+}
+
+nav .container .brand-logo .brand-content h1 {
+  font-size: 18px;
+}
+
+nav .container .brand-logo p {
+  font-size: 12px;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+nav .container .navbar-toggler {
+  font-size: 24px;
+}
+
+nav .container .navbar-toggler:hover {
+  color: var(--accent-color) !important;
+}
+
+nav .container .nav-ul ul li a {
+  color: var(--secondary-text-color);
+  font-size: 18px;
+  text-decoration: none;
+}
+
+nav .container .nav-ul ul li a:hover {
+  color: var(--accent-color);
+}
+
+nav .container .nav-ul ul li a img {
+  border: 2px solid #ffb86a;
+  width: 40px !important;
+  height: 40px !important;
+  object-fit: cover;
+}
+/*========================= End navbar =========================*/
+
+/*=========================== main ============================*/
+main section .container .my-card {
+  border-radius: 25px;
+  box-shadow: 0 15px 20px rgba(0, 0, 0, 0.2);
+}
+
+main section .container .my-card .item .img-info img {
+  border-top-right-radius: 25px;
+  border-top-left-radius: 25px;
+  height: 400px;
+  object-fit: cover;
+}
+
+main section .container .my-card .item .img-info .rate-reviews {
+  font-size: 14px;
+  top: 20px;
+  left: 30px;
+}
+
+main section .container .my-card .item .img-info .rate-reviews i {
+  color: #fdc700;
+}
+
+main section .container .my-card .item .img-info .rate-reviews .rate {
+  font-weight: 600;
+}
+
+main section .container .my-card .item .img-info .rate-reviews .reviews {
+  font-size: 12px;
+  color: var(--secondary-text-color);
+}
+
+main section .container .my-card .item .img-info .time {
+  left: 5%;
+  width: 90%;
+  bottom: 25px;
+}
+
+main section .container .my-card .item .img-info .time div i {
+  font-size: 18px;
+}
+
+main section .container .my-card .item .img-info .time div .title {
+  font-size: 12px;
+  color: var(--secondary-text-color);
+}
+
+main section .container .my-card .item .img-info .time div .changable-time {
+  font-weight: 700;
+  font-size: 14px;
+}
+
+main section .container .my-card .item .img-info .time div .first-icon {
+  color: #ff6900;
+}
+
+main section .container .my-card .item .img-info .time div .second-icon {
+  color: #fb2c36;
+}
+
+main section .container .my-card .item .img-info .time div .third-icon {
+  color: #2b7fff;
+}
+
+main section .container .my-card .item .card-body .inner .inner-child .btns button {
+  background-color: #ffedd4;
+  color: var(--accent-color);
+  border: none;
+  border-radius: 12px;
+  padding-block: 13px;
+  padding-inline: 15px;
+}
+
+main section .container .my-card .item .card-body .inner .inner-child .btns button:hover {
+  background-color: #ffd7a8;
+}
+
+main section .container .my-card .item .card-body .inner .inner-child .name-desc span {
+  border-radius: 12px;
+  padding-block: 3px;
+  padding-inline: 10px;
+  font-weight: 600;
+  font-size: 12px;
+}
+
+main section .container .my-card .item .card-body .inner .inner-child .name-desc .difficulty {
+  background-color: #dbfce7;
+  color: #008236;
+  margin-right: 5px;
+}
+
+main section .container .my-card .item .card-body .inner .inner-child .name-desc .category {
+  background-color: #dbeafe;
+  color: #1447e6;
+}
+
+main section .container .my-card .item .card-body .inner .inner-child .name-desc h3 {
+  font-size: 24px;
+}
+
+main section .container .my-card .item .card-body .inner .inner-child .name-desc p {
+  font-size: 14px;
+  color: var(--secondary-text-color);
+}
+
+
+main section .container .my-card .item .card-body .inner .alert-section{
+  background-color: #FEF2F2;
+  border-radius: 8px;
+  border-left: 5px solid #EA212A;
+}
+
+main section .container .my-card .item .card-body .inner .alert-section .f-p{
+  font-size: 14px;
+  font-weight: 600;
+  color: #AA222C;
+}
+
+main section .container .my-card .item .card-body .inner .alert-section .s-p{
+  font-size: 12px;
+  color: #EA212A;
+}
+
+main section .container .my-card .item .card-body .inner .alert-section i{
+  color: #EA212A;
+}
+
+main section .container .my-card .item .card-body .inner .tabs-section ul li button{
+  color: var(--secondary-text-color);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+main section .container .my-card .item .card-body .inner .tabs-section ul li .active{
+  color: var(--accent-color);
+}
+
+main section .container .my-card .item .card-body .inner .tabs-section ul li button:hover{
+  color:#364153;
+}
+
+.nav-item .nav-link {
+  border: none !important;
+  border-bottom: 0 !important;
+  transition: 0s;
+}
+
+.nav-item .nav-link:hover {
+  border: none !important;
+  border-bottom: 0 !important;
+}
+
+.nav-item .nav-link.active {
+  border: none;
+  border-bottom: 2px solid var(--accent-color) !important;
+} 
+
+main section .container .my-card .item .card-body .inner .tabs-section .tab-content .ingrediants-tab ul li div,
+main section .container .my-card .item .card-body .inner .tabs-section .tab-content .instructions-tab ul li div{
+  background-color: #FF6900;
+  border-radius: 50%;
+  height: 24px;
+  width: 24px;
+  flex-shrink: 0;
+  font-size: 12px;
+  color: white;
+  font-weight: 700;
+}
+
+main section .container .my-card .item .card-body .inner .tabs-section .tab-content .ingrediants-tab{
+  background-color: #FFF9EB;
+  padding: 25px;
+  border-radius: 15px;
+}
+
+main section .container .my-card .item .card-body .inner .tabs-section .tab-content .ingrediants-tab ul li span,
+main section .container .my-card .item .card-body .inner .tabs-section .tab-content .instructions-tab ul li span{
+  color: var(--secondary-text-color);
+}
+
+main section .container .my-card .item .card-body .inner .tabs-section .tab-content .ingrediants-tab,
+main section .container .my-card .item .card-body .inner .tabs-section .tab-content .instructions-tab,
+main section .container .my-card .item .card-body .inner .tabs-section .tab-content .nutrition
+{
+  height: 380px;
+  overflow-y: scroll;
+  scrollbar-width: thin;
+}
+
+main section .container .my-card .item .card-body .inner .tabs-section .tab-content .instructions-tab ul li div{
+  border-radius: 10px;
+  height: 50px;
+  width: 50px;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+main section .container .my-card .item .card-body .inner .tabs-section .tab-content .my-nutrition{
+  background-color: #F9FAFB;
+  border-radius: 7px;
+      padding-inline: 15px;
+}
+
+main section .container .my-card .item .card-body .inner .tabs-section .tab-content .my-nutrition .nutrition-title{
+  font-size: 12px;
+}
+
+main section .container .my-card .item .card-body .inner .tabs-section .tab-content .my-nutrition .nutrition-info{
+  font-size: 16px;
+  font-weight:700 ;
+}
+
+main section .container .my-card .item .card-body .inner .tabs-section .tab-content .my-nutrition .fire-icon,
+main section .container .my-card .item .card-body .inner .tabs-section .tab-content .my-nutrition .dumple-icon,
+main section .container .my-card .item .card-body .inner .tabs-section .tab-content .my-nutrition .carbohydrates-icon,
+main section .container .my-card .item .card-body .inner .tabs-section .tab-content .my-nutrition .fat-icon,
+main section .container .my-card .item .card-body .inner .tabs-section .tab-content .my-nutrition .fiber-icon,
+main section .container .my-card .item .card-body .inner .tabs-section .tab-content .my-nutrition .sodium-icon{
+  background-color: #FFEDD4;
+  color: #F54A00;
+  padding-inline: 10px;
+  padding-block:7px ;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+main section .container .my-card .item .card-body .inner .tabs-section .tab-content .my-nutrition .dumple-icon{
+    background-color: #DBEAFE;
+  color: #155DFC;
+}
+
+main section .container .my-card .item .card-body .inner .tabs-section .tab-content .my-nutrition .carbohydrates-icon{
+  background-color:#FEF9C2 ;
+  color: #D08700;
+}
+
+main section .container .my-card .item .card-body .inner .tabs-section .tab-content .my-nutrition .fat-icon{
+  background-color: #FFE2E2;
+  color: #E7000B;
+}
+
+main section .container .my-card .item .card-body .inner .tabs-section .tab-content .my-nutrition .fiber-icon{
+  background-color: #DBFCE7;
+  color: #00A63E;
+}
+
+main section .container .my-card .item .card-body .inner .tabs-section .tab-content .my-nutrition .sodium-icon{
+  background-color: #FCE7F3;
+  color: #E60076;
+}
+
+
+main section .container .my-card .item .card-body .inner .tabs-section .tab-content .chefs-tips .tip {
+  background-color: #FFFBEB;
+  border-radius: 12px;
+  border-left: 5px solid #FFBA03;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+main section .container .my-card .item .card-body .inner .tabs-section .tab-content .chefs-tips .tip  p{
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--secondary-text-color);
+}
+
+main section .container .my-card .item .card-body .inner .tabs-section .tab-content .chefs-tips .tip .chefs-icon{
+  background-color: #E17100;
+  border-radius: 50%;
+  height: 25px;
+  width: 1px;
+    margin-left: 10px;
+}
+
+main section .container .my-card .item .card-body .inner .tabs-section .tab-content .chefs-tips .tip  i{
+  color: white;
+  font-size: 10px;
+}
+
+main section .container .my-card .item .card-body .inner .another-recipe button{
+  font-size: 14px;
+  font-weight: 600;
+  color: white;
+  background-image: linear-gradient(to right, orange, red);
+  box-shadow: 0 3px 5px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s;
+}
+
+main section .container .my-card .item .card-body .inner .another-recipe button:hover{
+  transform: scale(1.05);
+  background-color: #EC1F00;
+  background-image: none;
+}

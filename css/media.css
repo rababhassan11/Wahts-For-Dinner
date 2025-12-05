@@ -1,0 +1,181 @@
+@media screen and (min-width: 576px) {
+}
+
+@media screen and (min-width: 768px) {
+  nav .container .brand-logo .brand-content h1 {
+    font-size: 24px;
+  }
+
+  nav .container .brand-logo p {
+    font-size: 14px;
+  }
+
+  nav .container .nav-ul ul li a {
+    font-size: 20px;
+  }
+
+  main section .container .my-card .item .img-info .rate-reviews .rate {
+    font-size: 16px;
+  }
+
+  main section .container .my-card .item .img-info .rate-reviews .reviews {
+    font-size: 14px;
+  }
+
+  main section .container .my-card .item .img-info .time div i {
+    font-size: 20px;
+  }
+
+  main section .container .my-card .item .img-info .time div .title {
+    font-size: 14px;
+  }
+
+  main section .container .my-card .item .img-info .time div .changable-time {
+    font-size: 16px;
+  }
+
+  main
+    section
+    .container
+    .my-card
+    .item
+    .card-body
+    .inner
+    .inner-child
+    .name-desc
+    h3 {
+    font-size: 36px;
+  }
+
+  main
+    section
+    .container
+    .my-card
+    .item
+    .card-body
+    .inner
+    .inner-child
+    .name-desc
+    p {
+    font-size: 18px;
+  }
+
+  main section .container .my-card .item .card-body .inner .alert-section .f-p {
+    font-size: 16px;
+  }
+
+  main section .container .my-card .item .card-body .inner .alert-section .s-p {
+    font-size: 14px;
+  }
+
+  main section .container .my-card .item .card-body .inner .alert-section i {
+    font-size: 20px;
+  }
+
+  main
+    section
+    .container
+    .my-card
+    .item
+    .card-body
+    .inner
+    .tabs-section
+    ul
+    li
+    button {
+    font-size: 16px;
+  }
+
+  main
+    section
+    .container
+    .my-card
+    .item
+    .card-body
+    .inner
+    .tabs-section
+    .tab-content
+    .my-nutrition
+    .nutrition-title {
+    font-size: 16px;
+  }
+
+  main
+    section
+    .container
+    .my-card
+    .item
+    .card-body
+    .inner
+    .tabs-section
+    .tab-content
+    .my-nutrition
+    .nutrition-info {
+    font-size: 20px;
+  }
+
+  main
+    section
+    .container
+    .my-card
+    .item
+    .card-body
+    .inner
+    .tabs-section
+    .tab-content
+    .my-nutrition {
+    width: 49%;
+  }
+
+  main
+    section
+    .container
+    .my-card
+    .item
+    .card-body
+    .inner
+    .tabs-section
+    .tab-content
+    .nutrition {
+    height: auto;
+    overflow-y: auto;
+  }
+
+  main
+    section
+    .container
+    .my-card
+    .item
+    .card-body
+    .inner
+    .another-recipe
+    button {
+    font-size: 16px;
+  }
+}
+
+@media screen and (min-width: 992px) {
+  main section .container .my-card .item .img-info img {
+    border-top-right-radius: 0px;
+    border-bottom-left-radius: 25px;
+    height: 750px;
+    object-fit: cover;
+  }
+
+  main section .container .my-card .item .img-info .time {
+    left: 7.5%;
+    width: 85%;
+    bottom: 25px;
+  }
+
+  main section .container .my-card .item .card-body {
+    height: 750px;
+    overflow-y: scroll;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+}
+
+@media screen and (min-width: 1400px) {
+}
